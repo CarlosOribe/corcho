@@ -19,7 +19,7 @@ Llevar el rediseño de la `opcion-4` a la `opcion-5` por partes, sin perder ning
 - Cómo se prueba: `tools/pruebas/func-c.py` (ver su LEEME), desde la etapa 1. Las de la `opcion-4` (`opcion-4-c-raylib/tools/pruebas/func-c.py`) reproducen ratón y teclado en un Weston sin pantalla y miran el JSON guardado; dependen de las coordenadas de la interfaz.
 - Línea base de las pruebas en la `opcion-4` (10/12, mundo 0): 22 pasan, 0 fallan y 5 se revisan a ojo por captura (filtro #, enfoque, búsqueda, zoom).
 - Línea base (10/12): compila sin avisos con `-Wall -Wextra`; con ASan/UBSan arranca y exporta sin errores. Único aviso de UBSan: `qsort` con lista vacía en `main.c:117` (inofensivo, viene de la `opcion-4`).
-- No hay git: cada etapa se trabaja en el sitio.
+- Git: repositorio público https://github.com/CarlosOribe/corcho (rama main), creado el 11/12. Cada etapa validada se sube en su commit.
 
 ## Decisiones de la fusión (aprobadas por el usuario el 10/12)
 - **Temas:** los 5 mundos del rediseño (Cuaderno, Metro, Suiza, Lienzo, Corcho) más los 3 propios de la `opcion-5` que no tienen equivalente (Blueprint, Nórdico, Obsidiana) = 8. Pizarra, Papel, Neón y el Cuaderno viejo de la `opcion-5` desaparecen; sus ids guardados se abren con el mundo que los reemplazó (igual que hizo la `opcion-4`).
