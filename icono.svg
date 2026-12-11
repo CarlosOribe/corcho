@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="3"/><feColorMatrix values="0 0 0 0 .35  0 0 0 0 .2  0 0 0 0 .08  0 0 0 .5 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <radialGradient id="p" cx=".35" cy=".3" r=".7"><stop offset="0" stop-color="#ff9a9a"/><stop offset=".6" stop-color="#c81d25"/></radialGradient>
+  </defs>
+  <rect x="48" y="48" width="928" height="928" rx="200" fill="#b5844f"/>
+  <rect x="48" y="48" width="928" height="928" rx="200" fill="#b5844f" filter="url(#n)"/>
+  <rect x="190" y="230" width="330" height="300" fill="#fff3a3" transform="rotate(-6 355 380)"/>
+  <rect x="530" y="470" width="320" height="290" fill="#cfe2ff" transform="rotate(5 690 615)"/>
+  <path d="M355 250 Q 540 520 690 480" stroke="#b3121c" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <circle cx="355" cy="250" r="40" fill="url(#p)"/>
+  <circle cx="690" cy="480" r="40" fill="url(#p)"/>
+</svg>

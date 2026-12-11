@@ -1,0 +1,49 @@
+/* Barra: menú de tipos, etiquetas, enfoque y selección múltiple (como en las opciones 1 y 2) */
+.toolbar .split { display: flex; }
+.toolbar .split .primary { border-radius: 9px 0 0 9px; }
+.toolbar .split .more {
+  border-radius: 0 9px 9px 0; margin-left: 1px; padding: 0 7px;
+  background: var(--ui-accent); color: #111; border-color: transparent;
+}
+.toolbar .toggle.active { background: var(--ui-accent); color: #111; border-color: transparent; }
+.toolbar .chip {
+  max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  background: var(--ui-accent); color: #111; border-color: transparent; font-weight: 650;
+}
+
+.board-menu .kind-item { display: flex; align-items: center; gap: 10px; width: 100%; }
+.board-menu .kind-item .ico { width: 20px; text-align: center; }
+.board-menu .kind-item small { margin-left: auto; color: var(--ui-muted); font-size: 11px; }
+.board-menu .tag-item { display: flex; width: 100%; }
+.board-menu .tag-item small { margin-left: auto; color: var(--ui-muted); }
+.board-menu .empty { padding: 6px; color: var(--ui-muted); font-size: 12px; }
+.board-menu .url-row { display: flex; gap: 6px; }
+.board-menu .url-row button { flex: none; background: var(--ui-accent); color: #111; font-weight: 650; }
+
+.selection-bar {
+  display: flex; align-items: center; gap: 6px; width: max-content;
+  padding: 7px 8px 7px 14px;
+  border: 1px solid var(--ui-border); border-radius: 14px;
+  background: var(--ui-bg); color: var(--ui-fg);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  font: 500 12.5px/1 'Inter', system-ui, sans-serif;
+}
+.selection-bar button, .selection-bar input {
+  font: inherit; color: inherit; height: 28px; border-radius: 8px;
+  border: 1px solid var(--ui-border); background: rgba(127, 127, 127, 0.12);
+  padding: 0 10px; cursor: pointer;
+}
+.selection-bar input { cursor: text; width: 170px; outline: none; }
+.selection-bar input:focus, .selection-bar button:hover { border-color: var(--ui-accent); }
+.selection-bar .swatch { width: 16px; height: 16px; padding: 0; border-radius: 50%; border: 1.5px solid rgba(0, 0, 0, 0.25); }
+.selection-bar .sep { width: 1px; height: 20px; background: var(--ui-border); }
+.selection-bar .count { font-weight: 650; margin-right: 4px; white-space: nowrap; }
+
+/* Editor de tarjeta: tipo y enlace web */
+.ed-kinds { display: flex; gap: 4px; }
+.ed-kinds button { flex: 1; height: 30px; padding: 0; font-size: 15px; }
+.ed-kinds button.active { background: var(--ui-accent); border-color: transparent; }
+.ed-web { display: flex; gap: 6px; }
+.ed-web input { font: 13px/1.2 'Inter', system-ui, sans-serif !important; padding: 6px 8px !important; }
+.ed-web button { flex: none; }

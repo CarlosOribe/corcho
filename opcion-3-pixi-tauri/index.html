@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corcho · PixiJS</title>
+  </head>
+  <body>
+    <div id="stage"></div>
+
+    <div class="panel top-left">
+      <div class="toolbar">
+        <span class="brand">Corcho</span>
+        <button id="back" class="back" hidden></button>
+        <button id="board-btn" class="board-btn" title="Tableros"></button>
+        <span class="sep"></span>
+        <button id="undo" class="icon" title="Deshacer (Ctrl+Z)">↶</button>
+        <button id="redo" class="icon" title="Rehacer (Ctrl+Shift+Z)">↷</button>
+        <div class="split">
+          <button id="add" class="primary">+ Idea</button>
+          <button id="add-more" class="more" title="Otros tipos: tareas, foto, enlace web, zona…">▾</button>
+        </div>
+        <input id="search" type="search" placeholder="Buscar…" />
+        <button id="tag" class="icon" title="Filtrar por etiqueta">#</button>
+        <button id="focus" class="icon toggle" title="Enfocar: atenúa lo que no está unido a la tarjeta seleccionada (F)">◎</button>
+        <span class="sep"></span>
+        <div id="themes" class="themes"></div>
+        <span class="sep"></span>
+        <button id="stress" title="Añade 1000 ideas para probar la velocidad">+1000</button>
+        <button id="clear" title="Vaciar tablero">🗑</button>
+      </div>
+    </div>
+
+    <div class="panel top-right"><div id="stats" class="stats"></div></div>
+
+    <div id="bottom" class="panel bottom-center"></div>
+    <div id="menu-root"></div>
+
+    <div id="editor" class="editor" hidden></div>
+    <div id="drop" class="drop-overlay" hidden></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

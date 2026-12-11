@@ -1,0 +1,949 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T01:46:19+00:00",
+  "title": "Design System: Corcho",
+  "extensions": {
+    "colorMeta": {
+      "cuaderno-paper": {
+        "role": "neutral",
+        "displayName": "Cuaderno Paper",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616162",
+          "#828283",
+          "#a4a5a6",
+          "#c8c9ca",
+          "#edeef0"
+        ]
+      },
+      "cuaderno-grid": {
+        "role": "neutral",
+        "displayName": "Cuaderno Grid",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242526",
+          "#404245",
+          "#5f6166",
+          "#7e8389",
+          "#a0a5ae",
+          "#c3cad5",
+          "#e7effc"
+        ]
+      },
+      "cuaderno-ballpoint": {
+        "role": "primary",
+        "displayName": "Cuaderno Ballpoint",
+        "tonalRamp": [
+          "#010231",
+          "#0a1d5c",
+          "#1f3a8a",
+          "#425da3",
+          "#6881bb",
+          "#90a5d3",
+          "#bac9ea",
+          "#e6efff"
+        ]
+      },
+      "cuaderno-card": {
+        "role": "neutral",
+        "displayName": "Cuaderno Card",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "cuaderno-card-edge": {
+        "role": "neutral",
+        "displayName": "Cuaderno Card Edge",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242527",
+          "#3f4247",
+          "#5c626a",
+          "#7b838e",
+          "#9ca6b5",
+          "#becadd",
+          "#e4efff"
+        ]
+      },
+      "cuaderno-text": {
+        "role": "neutral",
+        "displayName": "Cuaderno Text",
+        "tonalRamp": [
+          "#060a18",
+          "#1d2438",
+          "#37415b",
+          "#576179",
+          "#798297",
+          "#9ea5b6",
+          "#c4c9d5",
+          "#ebeef6"
+        ]
+      },
+      "cuaderno-ui-text": {
+        "role": "neutral",
+        "displayName": "Cuaderno Ui Text",
+        "tonalRamp": [
+          "#030920",
+          "#172342",
+          "#34415f",
+          "#55617b",
+          "#798298",
+          "#9ea5b5",
+          "#c5c9d3",
+          "#ebeef5"
+        ]
+      },
+      "cuaderno-ui-border": {
+        "role": "neutral",
+        "displayName": "Cuaderno Ui Border",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242527",
+          "#404245",
+          "#5e6167",
+          "#7e838a",
+          "#9fa5af",
+          "#c2cad6",
+          "#e7effc"
+        ]
+      },
+      "cuaderno-highlighter": {
+        "role": "neutral",
+        "displayName": "Cuaderno Highlighter",
+        "tonalRamp": [
+          "#0e0b01",
+          "#282515",
+          "#494222",
+          "#6d6227",
+          "#948328",
+          "#bca524",
+          "#e6c917",
+          "#ffef4d"
+        ]
+      },
+      "cuaderno-red-ink": {
+        "role": "tertiary",
+        "displayName": "Cuaderno Red Ink",
+        "tonalRamp": [
+          "#230000",
+          "#4e0008",
+          "#7d0e1a",
+          "#af232e",
+          "#de4249",
+          "#f97775",
+          "#ffa6a2",
+          "#ffd5d0"
+        ]
+      },
+      "cuaderno-green-ink": {
+        "role": "tertiary",
+        "displayName": "Cuaderno Green Ink",
+        "tonalRamp": [
+          "#001101",
+          "#002f10",
+          "#005026",
+          "#13743e",
+          "#3c975d",
+          "#70b885",
+          "#a1d9b0",
+          "#d1fbdb"
+        ]
+      },
+      "cuaderno-tab-yellow": {
+        "role": "secondary",
+        "displayName": "Cuaderno Tab Yellow",
+        "tonalRamp": [
+          "#0e0b02",
+          "#282517",
+          "#484228",
+          "#6c6132",
+          "#92833b",
+          "#baa543",
+          "#e3c949",
+          "#ffef69"
+        ]
+      },
+      "cuaderno-tab-pink": {
+        "role": "secondary",
+        "displayName": "Cuaderno Tab Pink",
+        "tonalRamp": [
+          "#11080a",
+          "#321f23",
+          "#58373f",
+          "#81515c",
+          "#ac6d7c",
+          "#da8a9d",
+          "#ffadc0",
+          "#ffd7e7"
+        ]
+      },
+      "cuaderno-tab-green": {
+        "role": "secondary",
+        "displayName": "Cuaderno Tab Green",
+        "tonalRamp": [
+          "#060d09",
+          "#1a2920",
+          "#2d4939",
+          "#426c54",
+          "#589170",
+          "#6fb78e",
+          "#8edeb0",
+          "#bfffd9"
+        ]
+      },
+      "cuaderno-tab-blue": {
+        "role": "secondary",
+        "displayName": "Cuaderno Tab Blue",
+        "tonalRamp": [
+          "#080b11",
+          "#1d2632",
+          "#344358",
+          "#4c6282",
+          "#6684ae",
+          "#82a7dc",
+          "#a5ccff",
+          "#d1f1ff"
+        ]
+      },
+      "cuaderno-tab-grey": {
+        "role": "secondary",
+        "displayName": "Cuaderno Tab Grey",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#3f4248",
+          "#5c616b",
+          "#7b8390",
+          "#9ca5b6",
+          "#bfcadd",
+          "#e6efff"
+        ]
+      },
+      "metro-enamel": {
+        "role": "neutral",
+        "displayName": "Metro Enamel",
+        "tonalRamp": [
+          "#030824",
+          "#172344",
+          "#35415f",
+          "#56617a",
+          "#798296",
+          "#9fa5b3",
+          "#c6c9d0",
+          "#ebeef5"
+        ]
+      },
+      "metro-dots": {
+        "role": "neutral",
+        "displayName": "Metro Dots",
+        "tonalRamp": [
+          "#020726",
+          "#13224a",
+          "#304068",
+          "#526183",
+          "#76829e",
+          "#9ba5ba",
+          "#c3c9d7",
+          "#ebeef7"
+        ]
+      },
+      "metro-board-text": {
+        "role": "neutral",
+        "displayName": "Metro Board Text",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242527",
+          "#404247",
+          "#5e6169",
+          "#7e828d",
+          "#a0a5b4",
+          "#c3c9db",
+          "#e9eeff"
+        ]
+      },
+      "metro-porcelain": {
+        "role": "neutral",
+        "displayName": "Metro Porcelain",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424241",
+          "#62615e",
+          "#84827e",
+          "#a7a59f",
+          "#cbc9c2",
+          "#f1eee5"
+        ]
+      },
+      "metro-plaque-text": {
+        "role": "neutral",
+        "displayName": "Metro Plaque Text",
+        "tonalRamp": [
+          "#040821",
+          "#182344",
+          "#354160",
+          "#56617b",
+          "#798298",
+          "#9ea5b5",
+          "#c5c9d2",
+          "#eceef5"
+        ]
+      },
+      "metro-bar": {
+        "role": "neutral",
+        "displayName": "Metro Bar",
+        "tonalRamp": [
+          "#030921",
+          "#19243f",
+          "#374259",
+          "#586175",
+          "#7b8292",
+          "#a0a5af",
+          "#c6c9cf",
+          "#eceef4"
+        ]
+      },
+      "metro-ui-text": {
+        "role": "neutral",
+        "displayName": "Metro Ui Text",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#606163",
+          "#818285",
+          "#a4a5a9",
+          "#c7c9ce",
+          "#eceef4"
+        ]
+      },
+      "metro-ui-border": {
+        "role": "neutral",
+        "displayName": "Metro Ui Border",
+        "tonalRamp": [
+          "#030825",
+          "#152249",
+          "#30406b",
+          "#516086",
+          "#7582a1",
+          "#9ba5bd",
+          "#c2c9d9",
+          "#ebeef7"
+        ]
+      },
+      "metro-line-red": {
+        "role": "secondary",
+        "displayName": "Metro Line Red",
+        "tonalRamp": [
+          "#230000",
+          "#4e0000",
+          "#7d0e0b",
+          "#b0231c",
+          "#e33d32",
+          "#fe7465",
+          "#ffa595",
+          "#ffd4c7"
+        ]
+      },
+      "metro-line-blue": {
+        "role": "secondary",
+        "displayName": "Metro Line Blue",
+        "tonalRamp": [
+          "#00042f",
+          "#031d5d",
+          "#133a8f",
+          "#2658c4",
+          "#4a7de5",
+          "#76a3fb",
+          "#a4c9ff",
+          "#d3efff"
+        ]
+      },
+      "metro-line-amber": {
+        "role": "primary",
+        "displayName": "Metro Line Amber",
+        "tonalRamp": [
+          "#110a02",
+          "#312209",
+          "#573d0d",
+          "#7f5910",
+          "#ab770f",
+          "#d89708",
+          "#ffbb42",
+          "#ffe489"
+        ]
+      },
+      "metro-line-green": {
+        "role": "secondary",
+        "displayName": "Metro Line Green",
+        "tonalRamp": [
+          "#001102",
+          "#002f11",
+          "#005025",
+          "#0b753c",
+          "#1e9b54",
+          "#60bc7d",
+          "#94dda8",
+          "#c7ffd5"
+        ]
+      },
+      "metro-line-grey": {
+        "role": "secondary",
+        "displayName": "Metro Line Grey",
+        "tonalRamp": [
+          "#090b10",
+          "#22252e",
+          "#3d414f",
+          "#5b6173",
+          "#7a8199",
+          "#9da4bd",
+          "#c2c8de",
+          "#e9eeff"
+        ]
+      },
+      "suiza-paper": {
+        "role": "neutral",
+        "displayName": "Suiza Paper",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424241",
+          "#616160",
+          "#828281",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#efefec"
+        ]
+      },
+      "suiza-dots": {
+        "role": "neutral",
+        "displayName": "Suiza Dots",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615e",
+          "#83837e",
+          "#a5a59f",
+          "#cacac3",
+          "#efefe9"
+        ]
+      },
+      "suiza-black": {
+        "role": "primary",
+        "displayName": "Suiza Black",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "suiza-reversed-text": {
+        "role": "neutral",
+        "displayName": "Suiza Reversed Text",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424241",
+          "#616160",
+          "#828281",
+          "#a5a5a3",
+          "#c9c9c6",
+          "#efefeb"
+        ]
+      },
+      "suiza-yellow": {
+        "role": "secondary",
+        "displayName": "Suiza Yellow",
+        "tonalRamp": [
+          "#0f0b01",
+          "#2b2411",
+          "#4e4018",
+          "#745f1b",
+          "#9d7f1b",
+          "#c7a015",
+          "#f3c301",
+          "#ffea72"
+        ]
+      },
+      "suiza-red": {
+        "role": "secondary",
+        "displayName": "Suiza Red",
+        "tonalRamp": [
+          "#250000",
+          "#520000",
+          "#820000",
+          "#b6110c",
+          "#e73428",
+          "#ff715f",
+          "#ffa392",
+          "#ffd3c4"
+        ]
+      },
+      "suiza-blue": {
+        "role": "secondary",
+        "displayName": "Suiza Blue",
+        "tonalRamp": [
+          "#00003a",
+          "#01156b",
+          "#0c32a0",
+          "#1e50d9",
+          "#497bed",
+          "#76a2ff",
+          "#a5c8ff",
+          "#d5efff"
+        ]
+      },
+      "suiza-white": {
+        "role": "secondary",
+        "displayName": "Suiza White",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "lienzo-canvas": {
+        "role": "neutral",
+        "displayName": "Lienzo Canvas",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616162",
+          "#828283",
+          "#a4a5a6",
+          "#c8c9cb",
+          "#edeef0"
+        ]
+      },
+      "lienzo-dots": {
+        "role": "neutral",
+        "displayName": "Lienzo Dots",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#414244",
+          "#606164",
+          "#808286",
+          "#a2a5aa",
+          "#c5c9d0",
+          "#ebeff5"
+        ]
+      },
+      "lienzo-ink": {
+        "role": "neutral",
+        "displayName": "Lienzo Ink",
+        "tonalRamp": [
+          "#080b0f",
+          "#21252a",
+          "#3f4247",
+          "#5e6165",
+          "#808286",
+          "#a3a5a7",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "lienzo-surface": {
+        "role": "neutral",
+        "displayName": "Lienzo Surface",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "lienzo-hairline": {
+        "role": "neutral",
+        "displayName": "Lienzo Hairline",
+        "tonalRamp": [
+          "#050b18",
+          "#1d2535",
+          "#3b4250",
+          "#5b616d",
+          "#7e828c",
+          "#a2a5ab",
+          "#c7c9cc",
+          "#edeef2"
+        ]
+      },
+      "lienzo-ui-border": {
+        "role": "neutral",
+        "displayName": "Lienzo Ui Border",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252525",
+          "#414243",
+          "#606163",
+          "#818284",
+          "#a3a5a8",
+          "#c7c9cd",
+          "#eceff3"
+        ]
+      },
+      "lienzo-blue": {
+        "role": "primary",
+        "displayName": "Lienzo Blue",
+        "tonalRamp": [
+          "#01042e",
+          "#081c5e",
+          "#193792",
+          "#2c55ca",
+          "#4576fb",
+          "#709fff",
+          "#9ec7ff",
+          "#cdeeff"
+        ]
+      },
+      "lienzo-thread": {
+        "role": "tertiary",
+        "displayName": "Lienzo Thread",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222529",
+          "#3e4348",
+          "#5c6269",
+          "#7b838c",
+          "#9ea6af",
+          "#c3cad2",
+          "#e9eff6"
+        ]
+      },
+      "lienzo-red": {
+        "role": "tertiary",
+        "displayName": "Lienzo Red",
+        "tonalRamp": [
+          "#210000",
+          "#4a0706",
+          "#771c17",
+          "#a7322a",
+          "#d64e43",
+          "#f27e71",
+          "#ffac9f",
+          "#ffd9ce"
+        ]
+      },
+      "lienzo-green": {
+        "role": "tertiary",
+        "displayName": "Lienzo Green",
+        "tonalRamp": [
+          "#001102",
+          "#002f11",
+          "#005025",
+          "#0b753c",
+          "#1e9b54",
+          "#60bc7d",
+          "#94dda8",
+          "#c7ffd5"
+        ]
+      },
+      "lienzo-amber": {
+        "role": "tertiary",
+        "displayName": "Lienzo Amber",
+        "tonalRamp": [
+          "#180600",
+          "#3d1a00",
+          "#663300",
+          "#924d00",
+          "#c06801",
+          "#e78b3b",
+          "#ffb578",
+          "#ffdfaf"
+        ]
+      },
+      "lienzo-note-yellow": {
+        "role": "secondary",
+        "displayName": "Lienzo Note Yellow",
+        "tonalRamp": [
+          "#0c0b05",
+          "#26251d",
+          "#444238",
+          "#65624c",
+          "#888462",
+          "#ada778",
+          "#d4cb8f",
+          "#fcf1a6"
+        ]
+      },
+      "lienzo-note-pink": {
+        "role": "secondary",
+        "displayName": "Lienzo Note Pink",
+        "tonalRamp": [
+          "#0e0a0b",
+          "#282425",
+          "#474042",
+          "#6b5d61",
+          "#907c82",
+          "#b79da5",
+          "#e0bfc9",
+          "#ffe3ee"
+        ]
+      },
+      "lienzo-note-green": {
+        "role": "secondary",
+        "displayName": "Lienzo Note Green",
+        "tonalRamp": [
+          "#090c0a",
+          "#222624",
+          "#3e4440",
+          "#5a645e",
+          "#77877d",
+          "#96ab9e",
+          "#b5d1c0",
+          "#d7f8e4"
+        ]
+      },
+      "lienzo-note-blue": {
+        "role": "secondary",
+        "displayName": "Lienzo Note Blue",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232528",
+          "#3f4247",
+          "#5c626a",
+          "#7b8390",
+          "#9ba6b7",
+          "#bccae0",
+          "#e0f0ff"
+        ]
+      },
+      "tooltip-ink": {
+        "role": "tertiary",
+        "displayName": "Tooltip Ink",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#252528",
+          "#424244",
+          "#616163",
+          "#828284",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "Danger",
+        "tonalRamp": [
+          "#200001",
+          "#49070d",
+          "#771b20",
+          "#a82f34",
+          "#dc4449",
+          "#fc7472",
+          "#ffa49f",
+          "#ffd3cd"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "chrome": {
+        "displayName": "Chrome",
+        "purpose": "Buttons, menu items, fields; the one working chrome size."
+      },
+      "chrome-strong": {
+        "displayName": "Chrome strong",
+        "purpose": "Primary/active controls and current board."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "The Corcho name in the bar."
+      },
+      "chrome-readout": {
+        "displayName": "Readout",
+        "purpose": "Tooltips, zoom %, status, thread-kind buttons."
+      },
+      "chrome-heading": {
+        "displayName": "Menu heading",
+        "purpose": "Sentence-case menu group headings."
+      },
+      "card-title-cuaderno": {
+        "displayName": "Handwritten title",
+        "purpose": "Cuaderno card and zone titles."
+      },
+      "card-body": {
+        "displayName": "Card body",
+        "purpose": "Markdown body in every world."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-soft",
+        "value": "4 layers: rect inflated 1.5k px, offset y 4+k, black 2.5% (k=1..4)",
+        "purpose": "Cards in Cuaderno, Metro, Lienzo."
+      },
+      {
+        "name": "panel-float",
+        "value": "4 layers: offset x 4-k, y 2+1.5k, black 3.5% (9% on Metro)",
+        "purpose": "Menus, zoom/status panel, minimap, contextual bar; absent in Suiza."
+      },
+      {
+        "name": "card-low-detail",
+        "value": "one rect offset (1,3), black 18%",
+        "purpose": "Card too small for text."
+      }
+    ],
+    "motion": [
+      {
+        "name": "caret-blink",
+        "value": "visible 0.55s of each 1s",
+        "purpose": "Text caret; no other transitions (immediate mode, redraw on input)."
+      },
+      {
+        "name": "drag-lift",
+        "value": "scale 1.03, tilt 0",
+        "purpose": "Card while dragged."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "far-zoom-card",
+        "value": "40px on-screen card width"
+      },
+      {
+        "name": "text-cutoff",
+        "value": "title under 4.5px on screen"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "top-bar",
+      "description": "48px docked bar shared by every world; only its palette changes.",
+      "html": "<nav class=\"ds-bar\"><b class=\"ds-bar-mark\">Corcho</b><span class=\"ds-bar-sep\"></span><button class=\"ds-bar-btn\">Principal</button><span class=\"ds-bar-sep\"></span><button class=\"ds-bar-primary\">+ Idea</button></nav>",
+      "css": ".ds-bar{display:flex;align-items:center;gap:6px;height:48px;padding:0 12px;background:#fff;border-bottom:1px solid #d5deec;font:500 13px Inter,sans-serif;color:#1d2a4a} .ds-bar-mark{font-weight:800;margin-right:6px} .ds-bar-sep{width:1px;height:18px;background:#d5deec} .ds-bar-btn{height:30px;padding:0 10px;border:0;border-radius:6px;background:transparent;font:600 13px Inter,sans-serif;color:#1d2a4a;cursor:pointer} .ds-bar-btn:hover{background:rgba(29,42,74,.07)} .ds-bar-primary{height:30px;padding:0 12px;border:0;border-radius:7px;background:#1f3a8a;color:#fff;font:600 13px Inter,sans-serif;cursor:pointer} .ds-bar-primary:hover{box-shadow:inset 0 0 0 30px rgba(255,255,255,.12)} .ds-bar button:focus-visible{outline:2px solid #1f3a8a;outline-offset:1px}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Accent fill; the + Idea action.",
+      "html": "<button class=\"ds-btn-primary\">+ Idea</button>",
+      "css": ".ds-btn-primary{height:30px;padding:0 12px;border:0;border-radius:7px;background:#1f3a8a;color:#fff;font:600 13px Inter,sans-serif;cursor:pointer} .ds-btn-primary:hover{box-shadow:inset 0 0 0 30px rgba(255,255,255,.12)} .ds-btn-primary:focus-visible{outline:2px solid #1f3a8a;outline-offset:2px}"
+    },
+    {
+      "name": "Default Button",
+      "kind": "button",
+      "refersTo": "button-default",
+      "description": "Bordered, unfilled; hover is a 7% wash of the shell text colour.",
+      "html": "<button class=\"ds-btn\">Duplicar</button>",
+      "css": ".ds-btn{height:30px;padding:0 12px;border:1px solid #d5deec;border-radius:7px;background:transparent;color:#1d2a4a;font:500 13px Inter,sans-serif;cursor:pointer} .ds-btn:hover{background:rgba(29,42,74,.07)} .ds-btn:focus-visible{outline:2px solid #1f3a8a;outline-offset:1px}"
+    },
+    {
+      "name": "Theme Segmented Control",
+      "kind": "chip",
+      "refersTo": "button-segment-on",
+      "description": "World switcher: segments on a 6% track, active segment filled with accent.",
+      "html": "<div class=\"ds-seg\"><button class=\"ds-seg-on\">Cuaderno</button><button>Metro</button><button>Suiza</button><button>Lienzo</button></div>",
+      "css": ".ds-seg{display:inline-flex;gap:2px;padding:3px;border-radius:8px;background:rgba(29,42,74,.06)} .ds-seg button{height:30px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:#1d2a4a;font:500 13px Inter,sans-serif;cursor:pointer} .ds-seg button:hover{background:rgba(29,42,74,.07)} .ds-seg .ds-seg-on{background:#1f3a8a;color:#fff;font-weight:600} .ds-seg button:focus-visible{outline:2px solid #1f3a8a}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "5% tint, 1px border; focus turns border and outer ring accent.",
+      "html": "<label class=\"ds-search\"><svg width=\"14\" height=\"14\" viewBox=\"-8 -8 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"><circle cx=\"-1.5\" cy=\"-1.5\" r=\"4.6\"/><line x1=\"2\" y1=\"2\" x2=\"6\" y2=\"6\"/></svg><input placeholder=\"Buscar en el tablero\"></label>",
+      "css": ".ds-search{position:relative;display:inline-flex;align-items:center;width:280px;color:rgba(29,42,74,.74)} .ds-search svg{position:absolute;left:9px} .ds-search input{width:100%;height:30px;padding:0 10px 0 30px;border:1px solid #d5deec;border-radius:7px;background:rgba(29,42,74,.05);color:#1d2a4a;font:500 13px Inter,sans-serif} .ds-search input::placeholder{color:rgba(29,42,74,.74)} .ds-search input:focus-visible{outline:none;background:rgba(29,42,74,.02);border-color:#1f3a8a;box-shadow:0 0 0 1px #1f3a8a}"
+    },
+    {
+      "name": "Menu",
+      "kind": "custom",
+      "refersTo": "menu",
+      "description": "Floating 300px panel with layered soft shadow, 30px rows, sentence-case group headings.",
+      "html": "<div class=\"ds-menu\"><div class=\"ds-menu-h\">Este tablero</div><button class=\"ds-menu-i ds-menu-cur\">Principal</button><button class=\"ds-menu-i\">Renombrar<span>F2</span></button></div>",
+      "css": ".ds-menu{width:300px;padding:6px;background:#fff;border:1px solid #d5deec;border-radius:10px;box-shadow:1px 3.5px 0 rgba(0,0,0,.035),2px 5px 1px rgba(0,0,0,.035),3px 6.5px 2px rgba(0,0,0,.035),4px 8px 3px rgba(0,0,0,.035);font-family:Inter,sans-serif} .ds-menu-h{padding:6px 10px 0;height:24px;box-sizing:border-box;font:600 11px Inter,sans-serif;color:rgba(29,42,74,.74)} .ds-menu-i{display:flex;justify-content:space-between;align-items:center;width:100%;height:30px;padding:0 10px;border:0;border-radius:6px;background:transparent;color:#1d2a4a;font:500 13px Inter,sans-serif;cursor:pointer} .ds-menu-i span{font:400 11px Inter,sans-serif;color:rgba(29,42,74,.74)} .ds-menu-i:hover{background:rgba(29,42,74,.07)} .ds-menu-cur{background:rgba(31,58,138,.16);font-weight:600} .ds-menu-i:focus-visible{outline:2px solid #1f3a8a}"
+    },
+    {
+      "name": "Tooltip",
+      "kind": "custom",
+      "refersTo": "tooltip",
+      "description": "Dark 26px tip under the bar; inverts on Metro.",
+      "html": "<span class=\"ds-tip\">Nueva idea (doble clic en el tablero)</span>",
+      "css": ".ds-tip{display:inline-block;height:26px;box-sizing:border-box;padding:6px 9px;border-radius:6px;background:rgba(24,24,27,.94);color:#fff;font:500 12px Inter,sans-serif}"
+    },
+    {
+      "name": "Cuaderno Card",
+      "kind": "card",
+      "refersTo": "card-cuaderno",
+      "description": "White card, protruding colour tab, ringed ballpoint pin, Caveat title; highlighter selection behind.",
+      "html": "<div class=\"ds-card\"><i class=\"ds-card-tab\"></i><i class=\"ds-card-pin\"></i><div class=\"ds-card-t\">Local primero</div><p>Todo se guarda en archivos JSON en la carpeta que elijas.</p></div>",
+      "css": ".ds-card{position:relative;width:230px;box-sizing:border-box;padding:18px 14px 10px;background:#fff;border:1px solid #c9d6ea;border-radius:3px;box-shadow:0 5px 1.5px rgba(0,0,0,.025),0 6px 3px rgba(0,0,0,.025),0 7px 4.5px rgba(0,0,0,.025),0 8px 6px rgba(0,0,0,.025);color:#3b4660;font:400 13px/1.45 Inter,sans-serif} .ds-card:hover{box-shadow:0 0 0 7px rgba(255,222,0,.6)} .ds-card-tab{position:absolute;left:12px;top:-8px;width:36px;height:14px;border-radius:3px;background:#ffe14d;z-index:-1} .ds-card-pin{position:absolute;left:50%;top:4px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#1f3a8a;box-shadow:0 0 0 1.5px #fff} .ds-card-t{font:700 27px/1.1 Caveat,cursive;color:#1f3a8a} .ds-card p{margin:4px 0 0}"
+    }
+  ],
+  "narrative": {
+    "northStar": "One Quiet Desk, Four Papers",
+    "overview": "**Creative North Star: \"One Quiet Desk, Four Papers\"**\n\nCorcho is one shell and four boards. The shell is a slim bar docked at the top plus a few small floating panels. Its geometry, type and behaviour are the same in every world. Each board world is complete in its own right: it sets the board surface, the card material, the pins, the thread colours and the thread geometry. When the user switches worlds, the shell keeps its shape and only takes on the new palette. Square worlds also lose their corners and shadows.\n\nThe canvas is the work, so the chrome stays quiet. Controls are 30px tall and set in Inter at one working size. Weight carries the hierarchy, not size. Nothing in the shell competes with the cards: there is no hint strip, no debug readout and no decorative chrome. Technical facts (fps, the vault folder, the shortcuts) live one click away in the overflow menu. The contextual bar appears at the bottom centre only while something is selected.\n\nEvery visual choice also costs draw calls. Depth comes from a handful of stacked translucent rectangles, never from blur. At far zoom a card falls back to a plain coloured rectangle, and all of it redraws only when there is input. The worlds are tied to their stored ids for file compatibility: Cuaderno `corcho`, Metro `pizarra`, Suiza `papel`, Lienzo `neon`.",
+    "keyCharacteristics": [
+      "One docked 48px top bar, shared by all four worlds; only its palette changes.",
+      "Four complete board worlds, each with its own thread geometry: hanging curve, 45° metro routing, orthogonal elbows.",
+      "Chrome sits at 13px Inter and is ranked by weight (500 / 600 / 800).",
+      "Thread kind reads by line form in every world, not by colour alone.",
+      "Immediate-mode drawing: no transitions, hover is a 7% wash of the text colour, and far zoom drops to plain rectangles."
+    ],
+    "rules": [
+      {
+        "name": "The Shell Borrows Four Roles Rule",
+        "body": "The shell takes only its surface, text, border and accent from the world. Its geometry, type and layout never change between worlds.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Size, Ranked by Weight Rule",
+        "body": "Chrome works at 13px and ranks by weight. Use 12px only for transient or secondary readouts and 11px only for menu headings and notes. Never add a larger chrome size.",
+        "section": "typography"
+      },
+      {
+        "name": "The Handwriting Stays Home Rule",
+        "body": "Caveat appears only where the world writes by hand (Cuaderno). It never appears in the shell.",
+        "section": "typography"
+      },
+      {
+        "name": "The Square World Rule",
+        "body": "When a world's card radius is 0 (Suiza), every shell rectangle becomes square. Panel shadows disappear, the bar underline thickens to 2px, outlines become 1.5px, and the 2px focus ring falls back to a single accent border.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put new world-specific looks in `Theme` data in `src/theme.c`, then branch on that data in the drawing code. Never branch on the world's name.",
+      "Do keep every chrome label at 13px and rank it with weight 500 / 600 / 800.",
+      "Do make every new thread kind readable by form (dash, dot or double line) as well as colour. Suiza depends on it.",
+      "Do route every shell rectangle through the shared rounded-rectangle helpers, so the Square World Rule applies automatically.",
+      "Do give every new board element a far-zoom fallback that costs one rectangle.",
+      "Do derive muted and hover colours as alpha of the world's text colour."
+    ],
+    "donts": [
+      "Don't change shell geometry, size or layout per world. Worlds change only palette, corners and shadow.",
+      "Don't add shadows or rounded corners to Suiza.",
+      "Don't use Caveat in the shell or in a world that does not write by hand.",
+      "Don't put debug stats, fps or a permanent hint strip on screen. They belong in the overflow menu.",
+      "Don't draw depth with blur or per-frame animation. The app redraws only on input.",
+      "Don't add font-glyph or emoji icons. Icons are stroked line drawings from `src/icons.c`."
+    ]
+  }
+}

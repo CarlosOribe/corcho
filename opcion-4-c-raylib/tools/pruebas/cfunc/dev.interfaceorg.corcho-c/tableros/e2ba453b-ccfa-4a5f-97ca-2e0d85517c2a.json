@@ -1,0 +1,125 @@
+{
+	"version":	3,
+	"id":	"e2ba453b-ccfa-4a5f-97ca-2e0d85517c2a",
+	"name":	"Principal",
+	"theme":	"corcho",
+	"ideas":	[{
+			"id":	"ef68af98-b442-4455-8d30-40411fd2b51e",
+			"x":	0,
+			"y":	0,
+			"title":	"Proyecto: tablero de ideas",
+			"body":	"Organizar ideas como en un corcho, **sin depender de internet**. #proyecto",
+			"color":	0,
+			"tilt":	-1.6000000238418579,
+			"attachments":	[],
+			"board":	null,
+			"kind":	"nota",
+			"w":	null,
+			"web":	null
+		}, {
+			"id":	"4b0468da-b8db-4647-a386-0096fc8d2f3f",
+			"x":	340,
+			"y":	-60,
+			"title":	"Temas visuales",
+			"body":	"Cuaderno, Metro, Suiza, Lienzo o Corcho: cámbialo arriba a la derecha.",
+			"color":	1,
+			"tilt":	1,
+			"attachments":	[],
+			"board":	null,
+			"kind":	"nota",
+			"w":	null,
+			"web":	null
+		}, {
+			"id":	"d882a2ee-8479-48b6-a6ef-786c7f29acf1",
+			"x":	320,
+			"y":	220,
+			"title":	"Conexiones",
+			"body":	"Arrastra desde la chincheta de una tarjeta hasta otra, o escribe [[Adjuntos]] en el texto. Haz clic en un hilo para darle tipo y etiqueta.",
+			"color":	2,
+			"tilt":	2.4000000953674316,
+			"attachments":	[],
+			"board":	null,
+			"kind":	"nota",
+			"w":	null,
+			"web":	null
+		}, {
+			"id":	"dcc12cd0-fcc6-463f-b68b-2514ac4fb2e6",
+			"x":	-320,
+			"y":	200,
+			"title":	"Adjuntos",
+			"body":	"Usa «Adjuntar» o suelta archivos encima de una tarjeta.",
+			"color":	3,
+			"tilt":	0.699999988079071,
+			"attachments":	[],
+			"board":	null,
+			"kind":	"nota",
+			"w":	null,
+			"web":	null
+		}, {
+			"id":	"ab159cdf-c9d2-43d1-a288-9a1db372a49a",
+			"x":	-300,
+			"y":	-140,
+			"title":	"Local primero",
+			"body":	"Todo se guarda en archivos JSON en la carpeta que elijas. #proyecto",
+			"color":	4,
+			"tilt":	2.9000000953674316,
+			"attachments":	[],
+			"board":	null,
+			"kind":	"nota",
+			"w":	null,
+			"web":	null
+		}, {
+			"id":	"eb584433-4594-4993-b3c5-44898a4b1866",
+			"x":	700,
+			"y":	120,
+			"title":	"Por hacer",
+			"body":	"- [x] Elegir un tema\n- [ ] Probar las zonas\n- [ ] Pegar una imagen con Ctrl+V",
+			"color":	0,
+			"tilt":	-1.7999999523162842,
+			"attachments":	[],
+			"board":	null,
+			"kind":	"mini",
+			"w":	null,
+			"web":	null
+		}],
+	"links":	[{
+			"id":	"96f0be46-b64e-45fa-aa63-393875d9f140",
+			"from":	"ef68af98-b442-4455-8d30-40411fd2b51e",
+			"to":	"4b0468da-b8db-4647-a386-0096fc8d2f3f",
+			"kind":	"rel",
+			"label":	""
+		}, {
+			"id":	"04e28def-7731-4707-a0fd-040774c1ddee",
+			"from":	"ef68af98-b442-4455-8d30-40411fd2b51e",
+			"to":	"d882a2ee-8479-48b6-a6ef-786c7f29acf1",
+			"kind":	"causa",
+			"label":	"se ve en"
+		}, {
+			"id":	"227072fe-c5ba-4306-8b11-23db98bd99a0",
+			"from":	"ef68af98-b442-4455-8d30-40411fd2b51e",
+			"to":	"dcc12cd0-fcc6-463f-b68b-2514ac4fb2e6",
+			"kind":	"rel",
+			"label":	""
+		}, {
+			"id":	"4bf8dab4-7526-4f39-9b54-91be3149f2b8",
+			"from":	"d882a2ee-8479-48b6-a6ef-786c7f29acf1",
+			"to":	"dcc12cd0-fcc6-463f-b68b-2514ac4fb2e6",
+			"kind":	"rel",
+			"label":	""
+		}, {
+			"id":	"84d2021a-0aa6-4610-b131-9f195022a4c9",
+			"from":	"ab159cdf-c9d2-43d1-a288-9a1db372a49a",
+			"to":	"ef68af98-b442-4455-8d30-40411fd2b51e",
+			"kind":	"apoya",
+			"label":	""
+		}],
+	"groups":	[{
+			"id":	"7834df1e-b40e-4fbe-8142-cdfe971c7706",
+			"x":	660,
+			"y":	40,
+			"w":	320,
+			"h":	300,
+			"title":	"Pendiente",
+			"color":	1
+		}]
+}

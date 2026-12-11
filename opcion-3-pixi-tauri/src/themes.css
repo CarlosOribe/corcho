@@ -1,0 +1,48 @@
+/* ============================================================
+   TEMAS: colores de la interfaz HTML (barra, menús, editor).
+   Los colores de las tarjetas, los hilos y las etiquetas NO van aquí:
+   salen de canvasThemes.ts (una sola fuente), que los publica como
+   variables CSS (--c0…--c4, --thread, --k-*, --label-*, --selected,
+   --title-font, --body-font) al cambiar de tema.
+   ============================================================ */
+
+:root,
+[data-theme='corcho'] {
+  --board-bg: #b5844f;
+  --thread-glow: drop-shadow(1px 2px 1px rgba(0, 0, 0, 0.4));
+  --ui-bg: rgba(45, 30, 18, 0.88);
+  --ui-fg: #fbefe2;
+  --ui-muted: rgba(251, 239, 226, 0.6);
+  --ui-accent: #ffb703;
+  --ui-border: rgba(255, 255, 255, 0.14);
+}
+
+[data-theme='pizarra'] {
+  --board-bg: #1f2b25;
+  --thread-glow: none;
+  --ui-bg: rgba(18, 26, 22, 0.92);
+  --ui-fg: #f1f1ea;
+  --ui-muted: rgba(241, 241, 234, 0.55);
+  --ui-accent: #fdf6a6;
+  --ui-border: rgba(255, 255, 255, 0.15);
+}
+
+[data-theme='papel'] {
+  --board-bg: #f6f5f1;
+  --thread-glow: none;
+  --ui-bg: rgba(255, 255, 255, 0.92);
+  --ui-fg: #1d1d1f;
+  --ui-muted: rgba(29, 29, 31, 0.5);
+  --ui-accent: #5b6cff;
+  --ui-border: rgba(0, 0, 0, 0.09);
+}
+
+[data-theme='neon'] {
+  --board-bg: #07070f;
+  --thread-glow: drop-shadow(0 0 4px #3dd5ff);
+  --ui-bg: rgba(14, 12, 30, 0.9);
+  --ui-fg: #ecebff;
+  --ui-muted: rgba(236, 235, 255, 0.5);
+  --ui-accent: #ff3df2;
+  --ui-border: rgba(178, 140, 255, 0.25);
+}
