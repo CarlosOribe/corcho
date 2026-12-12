@@ -32,7 +32,7 @@ Llevar el rediseño de la `opcion-4` a la `opcion-5` por partes, sin perder ning
 |---|---|---|
 | 0. Lo existente | `opcion-5` con los arreglos del 10/12 | validada |
 | 1. Pruebas automáticas | `tools/pruebas` en la `opcion-5`: las 27 pruebas de la `opcion-4` adaptadas a esta interfaz, más paleta, código, auto-organizar, exportar, dibujo y Zen | validada (11/12) |
-| 1.5. Selección de texto con el ratón | arrastrar dentro de una tarjeta para seleccionar texto (la `opcion-4` lo tiene, la `opcion-5` no) | entregada (esperando prueba): 30 bien, 5 a ojo |
+| 1.5. Selección de texto con el ratón | arrastrar dentro de una tarjeta para seleccionar texto (la `opcion-4` lo tiene, la `opcion-5` no) | validada (11/12) |
 | 2. Barra y menú «⋯» | barra fija del rediseño, buscador que abre la paleta, menú «⋯» (+1000, vaciar, atajos, fps, carpeta, exportar, Zen), pie con zoom y estado; sin tira de ayuda fija | pendiente |
 | 3. Mundos | estructura de tema del rediseño; Cuaderno, Metro, Suiza, Lienzo y Corcho; Blueprint, Nórdico y Obsidiana pasados a esa estructura; ids viejos mapeados | pendiente |
 | 4. Hilos | forma por mundo y esquive de tarjetas, conviviendo con puntos de control, tipo ortogonal y puntos de conexión | pendiente |
